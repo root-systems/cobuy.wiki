@@ -1,5 +1,9 @@
 **FLOWS**
 
+
+Flow chat link:
+https://www.draw.io/#G0B9Qp9qMj9fuyWFJvOHNsSzVyWDA
+
 **Sign up**
 
 - [x] Sign up as someone who wants to create/admin a new group
