@@ -7,6 +7,11 @@ https://www.draw.io/#G0B9Qp9qMj9fuyWFJvOHNsSzVyWDA
 Original issue:
 https://github.com/root-systems/cobuy/issues/25
 
+Previous Designs:
+
+- https://cloud.githubusercontent.com/assets/719605/23248222/27a6d670-fa03-11e6-8ef5-d6bec6f8a573.jpg
+- https://cloud.githubusercontent.com/assets/719605/23248235/31dffcde-fa03-11e6-8f96-5866caddab40.jpg
+
 **Sign up**
 
 - [x] Sign up as someone who wants to create/admin a new group
