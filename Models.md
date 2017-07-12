@@ -47,6 +47,8 @@ example: a carton of 12 eggs
 
 ### Quantity
 
+reference: http://www.qudt.org/
+
 - value
 - unit (each, kg, ...)
 
