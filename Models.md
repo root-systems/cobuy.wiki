@@ -96,17 +96,20 @@ unique per agent, order, resource(Type)
 
 - name
 - description
-- agent (owner)
-- tasks
+- ownerAgentId
+- childTaskRecipes
 
 ### TaskPlan
 
-- taskRecipe
-- agent (assignee)
-- due date (or range)
+- taskRecipeId
+- ? childTaskPlanIds [might not be necessary]
+- assignee (person or group or related agents (e.g. admins) being assigned)
+- ? contextAgentId (group the task is within)
+- ? due date (or range)
 
 ### TaskWork
 
-- taskPlan
-- agent (actor)
-- done date (or range)
+- taskPlanId
+- ? childTaskWorkIds [might not be necessary]
+- workerAgentId
+- ? done date (or range)
