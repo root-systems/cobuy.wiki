@@ -85,3 +85,10 @@ order "status":
 10. after shipment is divided and before shipment is packed
 11. after shipment is packed and while packs are being picked up
 12. after all packs are picked up
+
+---
+
+tasks
+
+- i want to prescribe an order for tasks to be completed
+- i want to track the completion of related tasks
