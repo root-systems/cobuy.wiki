@@ -11,6 +11,14 @@
 - description
 - avatar (image)
 - banner (image)
+- ?contact info (json)
+  - emails (home, work, etc)
+  - phone number (home, work, etc)
+
+specific to Person profile: contact information
+specific to Group profile: banner
+
+references: https://schema.org/Person, https://schema.org/Organization
 
 ### AgentCredential
 
