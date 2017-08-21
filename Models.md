@@ -60,7 +60,7 @@ reference: http://www.qudt.org/
 - value
 - unit (each, kg, ...)
 
-## Offering
+## Product
 
 - resource(Type)
 - priceSpecifications
@@ -73,7 +73,7 @@ reference: http://www.qudt.org/
 
 ## Order
 
-- offerings
+- products
 - intents
 - plans
 
