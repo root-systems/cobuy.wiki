@@ -1,5 +1,7 @@
 # STYLING
 
+- [setup design style guide issue](https://github.com/root-systems/cobuy/issues/68)
+
 - [Material-UI](http://www.material-ui.com/)
 
 - [Standard CSS properties reference](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Properties_Reference)
