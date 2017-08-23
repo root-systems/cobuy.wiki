@@ -81,7 +81,7 @@ reference: http://www.qudt.org/
 
 unique per agent, order, resource(Type)
 
-Individual's desired order
+An individual's desired order
 
 - agent
 - order
@@ -94,7 +94,7 @@ Individual's desired order
 
 unique per agent, order, resource(Type)
 
-Like an invoice - the order that's going to be executed
+Like an invoice - the whole group's order that's going to be executed and sent to the supplier
 
 - agent
 - order
