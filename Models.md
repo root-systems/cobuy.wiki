@@ -80,6 +80,7 @@ reference: http://www.qudt.org/
 ### OrderIntent
 
 unique per agent, order, resource(Type)
+
 Individual's desired order
 
 - agent
@@ -92,6 +93,7 @@ Individual's desired order
 ### OrderPlan
 
 unique per agent, order, resource(Type)
+
 Like an invoice - the order that's going to be executed
 
 - agent
