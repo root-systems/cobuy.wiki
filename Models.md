@@ -62,11 +62,12 @@ reference: http://www.qudt.org/
 
 ## Product
 
-- resource(Type)
-- priceSpecifications
+- resourceType
+- priceSpecs
 
-### PriceSpecification
+### PriceSpec
 
+- resourceTypeId
 - minimum
 - price
 - currency
