@@ -47,6 +47,9 @@ references: https://schema.org/Person, https://schema.org/Organization
 - name
 - description
 - image
+
+later:
+
 - items (json array)
   - resourceType
   - quantity
@@ -62,12 +65,12 @@ reference: http://www.qudt.org/
 
 ## Product
 
-- resourceType
-- priceSpecs
+- resourceType (via resourceTypeId)
+- priceSpecs (via foreign productId)
 
 ### PriceSpec
 
-- resourceTypeId
+- productId
 - minimum
 - price
 - currency
