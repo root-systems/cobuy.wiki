@@ -80,6 +80,8 @@ reference: http://www.qudt.org/
 - products
 - intents
 - plans
+- name
+- description
 
 ### OrderIntent
 
