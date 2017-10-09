@@ -63,6 +63,11 @@ reference: http://www.qudt.org/
 - value
 - unit (each, kg, ...)
 
+### Offering
+
+- resourceType
+- priceSpecifications
+
 ## Product
 
 - resourceType (via resourceTypeId)
