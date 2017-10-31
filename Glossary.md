@@ -9,9 +9,9 @@ State of an account. List of current dues and paid items.
 
 ---
 
-##Tasks
+## Tasks
 
-###TaskRecipe
+### TaskRecipe
 What is this task about?
 (lives in tasks/data/recipes.js, eventually will live in database)
 If we want a user to create their profile, we give them a taskPlan, with the correct taskRecipe id
@@ -25,13 +25,13 @@ export const createProfile = {
 }
 ```
 
-###TaskPlan
+### TaskPlan
 Who is this task assigned to?
 (lives in database)
 A record that links a user to a taskRecipe
 
 
-###TaskWork
+### TaskWork
 A record that the associated task plan is done
 (lives in database)
 
