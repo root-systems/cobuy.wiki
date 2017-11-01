@@ -82,35 +82,34 @@ reference: http://www.qudt.org/
 
 ## Order
 
-- products
-- intents
-- plans
-- name
-- description
+- supplierAgentId
+- consumerAgentId
+- adminAgentId
 
 ### OrderIntent
 
-unique per agent, order, resource(Type)
+unique per order, agent, product, priceSpec
 
 An individual's desired order
 
-- agent
-- order
-- resource(Type)
+- orderId
+- agentId
+- productId
+- priceSpecId
 - desiredQuantity
 - minimumQuantity
 - maximumQuantity
 
 ### OrderPlan
 
-unique per agent, order, resource(Type)
+unique per order, agent, product, priceSpec
 
-Like an invoice - the whole group's order that's going to be executed and sent to the supplier
+Like an invoice - the order that's going to be executed and sent to the supplier
 
-- agent
-- order
-- offering
-- resource(Type)
+- orderId
+- agentId
+- productId
+- priceSpecId
 - quantity
 
 ## Task
