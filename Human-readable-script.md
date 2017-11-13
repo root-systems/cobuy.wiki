@@ -1,4 +1,4 @@
-# Welcome to the human-readable script for integration tests and demo videos!!
+## Welcome to the human-readable script for integration tests and demo videos!!
 
 - pull down latest version of master branch
 - `npm run burnthemall` because why not?
@@ -88,7 +88,7 @@ Iain's run through:
 
 ---
 
-## TODO to keep this current:
+### TODO to keep this current:
 
 - add more data to demo data seed as needed
 
