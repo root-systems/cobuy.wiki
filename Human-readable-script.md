@@ -5,12 +5,12 @@
 - `npm run dev`
 - open `localhost:3000` in browser
 
-_Welcome to the Cobuy landing page! Oooo so pretty!_
+> _Welcome to the Cobuy landing page! Oooo so pretty!_
 
 - click `Register`
 - create a new account with a legit email address (yours, preferably!)
 
-_A wild dashboard has appeared! It has a `Create your profile` task ability! Amaze!_
+> _A wild dashboard has appeared! It has a `Create your profile` task ability! Amaze!_
 
 - click `Create Your Profile`
 - click `Edit Profile`
@@ -22,11 +22,11 @@ _A wild dashboard has appeared! It has a `Create your profile` task ability! Ama
 - click `Save Profile`
 - click `Done` button in top right corner
 
-_OMG you completed your first task! High five!_
+> _OMG you completed your first task! High five!_
 
 - click `Start Order`
 
-_You have gained a new `Complete Order Pre-Requisites` ability! Wow!_
+> _You have gained a new `Complete Order Pre-Requisites` ability! Wow!_
 
 - click `Complete Order Pre-Requisites`
 - click `Finish pre-requisites for ordering`
@@ -37,7 +37,7 @@ _You have gained a new `Complete Order Pre-Requisites` ability! Wow!_
 - click `Save Profile`
 - hit that `Next` button
 
-_Whoa! Fancy task switchy thing is asking you to `Invite Your Members`! Is this the future?! Your details should already be autofilled as the first member of your group - now invite your friends!_
+> _Whoa! Fancy task switchy thing is asking you to `Invite Your Members`! Is this the future?! Your details should already be autofilled as the first member of your group - now invite your friends!_
 
 - enter the details of one or more legit people as other members of your group (they need to be legit so we can test/demo the fancy real-time order update feature later down the track)
 - `Done`!
@@ -47,7 +47,7 @@ _Whoa! Fancy task switchy thing is asking you to `Invite Your Members`! Is this 
 - click `Save Profile`
 - hit that `Next` button
 
-_Bonus level unlocked! Now you can add products to your supplier's product list! Incredible!_
+> _Bonus level unlocked! Now you can add products to your supplier's product list! Incredible!_
 
 - click `Create new product`
 - click `Edit Product`
@@ -60,7 +60,7 @@ _Bonus level unlocked! Now you can add products to your supplier's product list!
 - hit that `Next` button
 - [`Done` and `Done` (and I mean done)](https://www.youtube.com/watch?v=lsAA-3F4NWs)
 
-_Keep going friend! You're almost there!_
+> _Keep going friend! You're almost there!_
 
 - click `Start Order`
 - select the group you setup just before
