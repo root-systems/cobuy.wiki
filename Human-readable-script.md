@@ -60,7 +60,7 @@ _Bonus level unlocked! Now you can add products to your supplier's product list!
 - hit that `Next` button
 - [`Done` and `Done` (and I mean done)](https://www.youtube.com/watch?v=lsAA-3F4NWs)
 
-_ Keep going friend! You're almost there!_
+_Keep going friend! You're almost there!_
 
 - click `Start Order`
 - select the group you setup just before
