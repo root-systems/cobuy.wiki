@@ -59,12 +59,27 @@
 - click `Save price specifications`
 - hit that `Next` button
 - [`Done` and `Done` (and I mean done)](https://www.youtube.com/watch?v=lsAA-3F4NWs)
+- **TODO: what's the flow for adding more than one product? Add this!**
 
 > _Keep going friend! You're almost there!_
 
 - click `Start Order`
 - select the group you setup just before
-- 
+- click `Next`
+- select the supplier you setup just before
+- click `Next`
+- select yourself as an admin
+- click `Next`, and/or maybe `Done` **(TODO: find out this flow)**
+
+> _Woosh! Back to the dashboard! A wild `Add Items To This Order` task has appeared! As a member of the group for which you just set up an order (words...), you can now place your own, unique-like-a-snowflake order_ <3
+
+- click `Add Items To This Order`
+
+> _Basking in the glory of this glorious product list, you..._
+
+- select the first product by hitting `Click Here`
+- enter the quantities you "want to buy" at each price point
+- click `Add`
 
 
 
