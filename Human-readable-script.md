@@ -57,9 +57,9 @@
 - click `Add price specification` again!
 - enter details for second price spec, with quantity greater than, and price less than, the first price spec
 - click `Save price specifications`
+- repeat the above block of instructions for at least two more products (so three in total)
 - hit that `Next` button
 - [`Done` and `Done` (and I mean done)](https://www.youtube.com/watch?v=lsAA-3F4NWs)
-- **TODO: what's the flow for adding more than one product? Add this!**
 
 > _Keep going friend! You're almost there!_
 
