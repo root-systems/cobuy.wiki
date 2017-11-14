@@ -79,17 +79,19 @@
 
 - select the first product by hitting `Click Here`
 - enter the quantities you "want to buy" at each price point
-- click `Add`
+- click `Add` to add this product to your order
+- do the same as above for as many other products as you like
+- click `Done` when you're done...
 
+> _You have reached the end of the ordering part of the journey... for now. Meanwhile, let's make sure we can log out and log back in again..._
 
+- click the hamburger menu on the top left, and click `Log Out`
+- click the `Sign In` button on the beautiful Cobuy landing page (it's so beautiful *tear*)
+- enter your email and password into the respective fields
+- click `Sign In`
 
-Iain's run through:
-```
-- create 3 products, each with 2 price specs
-- start order
-- select the group
-- select the supplier
-- select myself as admin
+> _Congratulations! You did the things!
+
 
 (new browser)
 - sign in as another member
