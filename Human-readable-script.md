@@ -90,7 +90,7 @@
 - enter your email and password into the respective fields
 - click `Sign In`
 
-> _Congratulations! You did the things!
+> _Congratulations! You did the things!_
 
 
 (new browser)
