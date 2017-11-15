@@ -39,7 +39,10 @@
 
 > _Whoa! Fancy task switchy thing is asking you to `Invite Your Members`! Is this the future?! Your details should already be autofilled as the first member of your group - now invite your friends!_
 
-- enter the details of one or more legit people as other members of your group (they need to be legit so we can test/demo the fancy real-time order update feature later down the track)
+- enter the name and email of one or more legit people as other members of your group (they need to be legit so we can test/demo the fancy real-time order update feature later down the track)
+- ensure the check box is ticked for each member you want to add
+- click `Invite Members`
+- click `Next`
 - `Done`!
 - click `Setup supplier profile and products`
 - click `Edit Profile`
@@ -52,6 +55,7 @@
 - click `Create new product`
 - click `Edit Product`
 - enter details of a product, including a beautiful picture link
+- click `Save Product`
 - click `Add price specification`
 - enter details for first price spec
 - click `Add price specification` again!
