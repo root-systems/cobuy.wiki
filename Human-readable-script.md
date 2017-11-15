@@ -27,7 +27,59 @@
 
 - click `Start Order`
 
-> _You have gained a new `Complete Order Pre-Requisites` ability! Wow!_
+> _A `Complete Order Pre-Requisites` task appears! This is a bit silly since that stuff has already been set up, but until that's tidied up, let's roll with it..._
+
+- click `Complete Order Pre-Requisites`
+- click `Finish pre-requisites for ordering`
+- click `Setup group profile and members`
+
+> _Since we're just playing this silly game to get to the juicy bits, we don't need to actually set this stuff up, we just need to trick the app into thinking we have..._
+
+- click `Done` in the top right hand corner
+- click `Setup supplier profile and products`
+- `Done` and `Done`
+
+> _Now this is where it starts to get serious..._
+
+- click `Start Order`
+- select _Ruru Kahui Ako_ as the group
+- click `Next`
+- select the supplier you setup just before
+- click `Next`
+- select yourself as an admin
+- click `Next`
+- `Done` and `Done`!
+
+> _Woosh! Back to the dashboard! A wild `Add Items To This Order` task has appeared! As a member of the group for which you just set up an order (words...), you can now place your own, unique-like-a-snowflake order_ <3
+
+- click `Add Items To This Order`
+
+> _Basking in the glory of this glorious product list, you..._
+
+- select the first product by hitting `Click Here`
+- enter the quantities you "want to buy" at each price point
+- click `Add` to add this product to your order
+- do the same as above for as many other products as you like
+- click `Done` when you're done...
+
+> _You have reached the end of the ordering part of the journey... for now. Meanwhile, let's make sure we can log out and log back in again..._
+
+- click the hamburger menu on the top left, and click `Log Out`
+- click the `Sign In` button on the beautiful Cobuy landing page (it's so beautiful *tear*)
+- enter your email and password into the respective fields
+- click `Sign In`
+
+> _Congratulations! You did the things! Now we are going to test the live update feature, which as of 16/11/17, can only be tested with the seed data. So..._
+
+- click the hamburger menu on the top left, and click `Log Out`
+- click `Sign In` on the landing page
+- enter _dan@rootsystems.nz_ in the email field
+- enter _password_ in the password field
+- click 'Sign In`
+
+> _Your dashboard is so minimalistic! The seed data means you've already created your profile and setup a group, supplier and products. Let's get this order started..._
+
+- click `Start Order`
 
 - click `Complete Order Pre-Requisites`
 - click `Finish pre-requisites for ordering`
@@ -76,28 +128,6 @@
 - select yourself as an admin
 - click `Next`
 - `Done` and `Done`!
-
-> _Woosh! Back to the dashboard! A wild `Add Items To This Order` task has appeared! As a member of the group for which you just set up an order (words...), you can now place your own, unique-like-a-snowflake order_ <3
-
-- click `Add Items To This Order`
-
-> _Basking in the glory of this glorious product list, you..._
-
-- select the first product by hitting `Click Here`
-- enter the quantities you "want to buy" at each price point
-- click `Add` to add this product to your order
-- do the same as above for as many other products as you like
-- click `Done` when you're done...
-
-> _You have reached the end of the ordering part of the journey... for now. Meanwhile, let's make sure we can log out and log back in again..._
-
-- click the hamburger menu on the top left, and click `Log Out`
-- click the `Sign In` button on the beautiful Cobuy landing page (it's so beautiful *tear*)
-- enter your email and password into the respective fields
-- click `Sign In`
-
-> _Congratulations! You did the things!_
-
 
 
 ```
