@@ -2,6 +2,7 @@
 
 - pull down latest version of master branch
 - `npm run burnthemall` because why not?
+- `npm run burnthedb` get some seed data in there!
 - `npm run dev`
 - open `localhost:3000` in browser
 
