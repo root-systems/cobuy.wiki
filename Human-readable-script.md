@@ -1,7 +1,7 @@
 ## Welcome to the human-readable script for integration tests and demo videos!!
 
 - pull down latest version of master branch
-- `npm run burnthemall` because why not?
+- `npm run burnthemall` muahahahaha!
 - `npm run burnthedb` get some seed data in there!
 - `npm run dev`
 - open `localhost:3000` in browser
@@ -9,7 +9,7 @@
 > _Welcome to the Cobuy landing page! Oooo so pretty!_
 
 - click `Register`
-- create a new account with a legit email address (yours, preferably!)
+- create a new account with a legit email address (yours, but not one included in the db seed file (yourfirstname@rootsystems.nz), firstname.lastname@rootsystems.nz is fine)
 
 > _A wild dashboard has appeared! It has a `Create your profile` task ability! Amaze!_
 
@@ -40,7 +40,7 @@
 
 > _Whoa! Fancy task switchy thing is asking you to `Invite Your Members`! Is this the future?! Your details should already be autofilled as the first member of your group - now invite your friends!_
 
-- enter the name and email of one or more legit people as other members of your group (they need to be legit so we can test/demo the fancy real-time order update feature later down the track)
+- enter the name and email of one or more legit people as other members of your group (they need to be legit so we can test/demo the fancy real-time order update feature later down the track, same deal as above with db seed file accounts)
 - ensure the check box is ticked for each member you want to add
 - click `Invite Members`
 - click `Next`
@@ -74,7 +74,8 @@
 - select the supplier you setup just before
 - click `Next`
 - select yourself as an admin
-- click `Next`, and/or maybe `Done` **(TODO: find out this flow)**
+- click `Next`
+- `Done` and `Done`!
 
 > _Woosh! Back to the dashboard! A wild `Add Items To This Order` task has appeared! As a member of the group for which you just set up an order (words...), you can now place your own, unique-like-a-snowflake order_ <3
 
