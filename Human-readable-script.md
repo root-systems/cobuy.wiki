@@ -43,7 +43,7 @@
 - `Done`!
 - click `Setup supplier profile and products`
 - click `Edit Profile`
-- enter the details of a make-believe (or real, if you want) supplier, including the avatar doo-dad
+- enter the details of a make-believe (or real, if you want) supplier, including the avatar doo-dad as above
 - click `Save Profile`
 - hit that `Next` button
 
@@ -58,7 +58,7 @@
 - click `Add price specification` again!
 - enter details for second price spec, with quantity greater than, and price less than, the first price spec
 - click `Save price specifications`
-- repeat the above block of instructions for at least two more products (so three in total)
+- repeat the above block of instructions for at least two more products (so three products in total)
 - hit that `Next` button
 - [`Done` and `Done` (and I mean done)](https://www.youtube.com/watch?v=lsAA-3F4NWs)
 
@@ -89,10 +89,8 @@
 
 - click the hamburger menu on the top left, and click `Log Out`
 - click the `Sign In` button on the Cobuy landing page
-- enter your email and password into the respective fields
+- enter the email and password you used originally into the respective fields
 - click `Sign In`
-
-********
 
 > _Congratulations! You did the things! Now we are going to test the live update feature, which as of 16/11/17, can only be tested with the seed data. So..._
 
@@ -136,8 +134,8 @@
 > _My, look at all these lovely products! Let's order some... but first! To test the live order update feature, we need to log in as another member of the "Ruru Kahui Ako" group. The current hack for this requires that we take note of the task route on this product screen, so..._
 
 - highlight and copy the route in the address bar (it should look like `http://localhost:3000/tasks/#`)
-- open a new **Incognito window** in your browser and position these two browser windows so you can see both at the same time
-- go to `localhost:3000`
+- open a new incognito window in your browser and position these two browser windows so you can see both at the same time
+- in the incognito window, go to `localhost:3000`
 - click the `Sign In` button on the landing page
 - enter _sarah@rootsystems.nz_ in the email field
 - enter _password_ in the password field
@@ -162,20 +160,15 @@
 
 > _Watch Dan's window to see that Sarah's laptop order displays - under the first price point it should say `Sarah Rogers is buying 30`, and under the second price point it should say `Sarah Rogers is buying 80`_
 
+> _That's it! That's all the things we have to test... for meow!!_
 
-
-
+---
 
 ```
-(new browser)
-- sign in as another member
-- create profile
-- cast intents in open order at same time as original member is casting intents (i.e. demoing realtime)
 - order closes (how? timer that we skip to in video?)
 - admin sees order complete invoice
 - admin sees order complete sheet breakdown by group member
 ```
-
 
 ---
 
