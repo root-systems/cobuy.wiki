@@ -160,7 +160,7 @@
 
 > _Watch Dan's window to see that Sarah's laptop order displays - under the first price point it should say `Sarah Rogers is buying 30`, and under the second price point it should say `Sarah Rogers is buying 80`_
 
-That's it! That's all the things we have to test! for meow...
+That's it! That's all the things we have to test! For meow...
 
 ---
 
