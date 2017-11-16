@@ -1,7 +1,7 @@
 ## Welcome to the human-readable script for integration tests and demo videos!!
 
 - pull down latest version of master branch
-- `npm run burnthemall` muahahahaha!
+- `npm run burnthemall`
 - `npm run burnthedb` get some seed data in there!
 - `npm run dev`
 - open `localhost:3000` in browser
@@ -9,7 +9,7 @@
 > _Welcome to the Cobuy landing page! Oooo so pretty!_
 
 - click `Register`
-- create a new account with a legit email address (yours, but not one included in the db seed file (yourfirstname@rootsystems.nz), firstname.lastname@rootsystems.nz is fine)
+- create a new account with an email and password that you will remember later (can be real or fake)
 
 > _A wild dashboard has appeared! It has a `Create your profile` task ability! Amaze!_
 
@@ -26,80 +26,24 @@
 > _OMG you completed your first task! High five!_
 
 - click `Start Order`
-
-> _A `Complete Order Pre-Requisites` task appears! This is a bit silly since that stuff has already been set up, but until that's tidied up, let's roll with it..._
-
-- click `Complete Order Pre-Requisites`
-- click `Finish pre-requisites for ordering`
-- click `Setup group profile and members`
-
-> _Since we're just playing this silly game to get to the juicy bits, we don't need to actually set this stuff up, we just need to trick the app into thinking we have..._
-
-- click `Done` in the top right hand corner
-- click `Setup supplier profile and products`
-- `Done` and `Done`
-
-> _Now this is where it starts to get serious..._
-
-- click `Start Order`
-- select _Ruru Kahui Ako_ as the group
-- click `Next`
-- select the supplier you setup just before
-- click `Next`
-- select yourself as an admin
-- click `Next`
-- `Done` and `Done`!
-
-> _Woosh! Back to the dashboard! A wild `Add Items To This Order` task has appeared! As a member of the group for which you just set up an order (words...), you can now place your own, unique-like-a-snowflake order_ <3
-
-- click `Add Items To This Order`
-
-> _Basking in the glory of this glorious product list, you..._
-
-- select the first product by hitting `Click Here`
-- enter the quantities you "want to buy" at each price point
-- click `Add` to add this product to your order
-- do the same as above for as many other products as you like
-- click `Done` when you're done...
-
-> _You have reached the end of the ordering part of the journey... for now. Meanwhile, let's make sure we can log out and log back in again..._
-
-- click the hamburger menu on the top left, and click `Log Out`
-- click the `Sign In` button on the beautiful Cobuy landing page (it's so beautiful *tear*)
-- enter your email and password into the respective fields
-- click `Sign In`
-
-> _Congratulations! You did the things! Now we are going to test the live update feature, which as of 16/11/17, can only be tested with the seed data. So..._
-
-- click the hamburger menu on the top left, and click `Log Out`
-- click `Sign In` on the landing page
-- enter _dan@rootsystems.nz_ in the email field
-- enter _password_ in the password field
-- click 'Sign In`
-
-> _Your dashboard is so minimalistic! The seed data means you've already created your profile and setup a group, supplier and products. Let's get this order started..._
-
-- click `Start Order`
-
 - click `Complete Order Pre-Requisites`
 - click `Finish pre-requisites for ordering`
 - click `Setup group profile and members`
 - click `Edit Profile`
 - enter the details for your humble group, and do the avatar thing, as above (remember to click `Save Avatar` when you're done!)
-- click `Save Avatar`
 - click `Save Profile`
 - hit that `Next` button
 
 > _Whoa! Fancy task switchy thing is asking you to `Invite Your Members`! Is this the future?! Your details should already be autofilled as the first member of your group - now invite your friends!_
 
-- enter the name and email of one or more legit people as other members of your group (they need to be legit so we can test/demo the fancy real-time order update feature later down the track, same deal as above with db seed file accounts)
+- enter the name and email of one or more people as other members of your group (can be real or fake)
 - ensure the check box is ticked for each member you want to add
 - click `Invite Members`
 - click `Next`
 - `Done`!
 - click `Setup supplier profile and products`
 - click `Edit Profile`
-- enter the details of a make-believe (or real, if you have one) supplier, including the avatar doo-dad
+- enter the details of a make-believe (or real, if you want) supplier, including the avatar doo-dad
 - click `Save Profile`
 - hit that `Next` button
 
@@ -128,6 +72,82 @@
 - select yourself as an admin
 - click `Next`
 - `Done` and `Done`!
+
+> _Woosh! Back to the dashboard! A wild `Add Items To This Order` task has appeared! As a member of the group for which you just set up an order (words...), you can now place your own, unique-like-a-snowflake order <3_
+
+- click `Add Items To This Order`
+
+> _Basking in the glory of this glorious product list, you..._
+
+- select the first product by hitting `Click Here`
+- enter the quantities you "want to buy" at each price point
+- click `Add` to add this product to your order
+- do the same as above for as many other products as you like
+- click `Done` when you're done...
+
+> _You have reached the end of the ordering part of the journey... for now. Meanwhile, let's make sure we can log out and log back in again..._
+
+- click the hamburger menu on the top left, and click `Log Out`
+- click the `Sign In` button on the Cobuy landing page
+- enter your email and password into the respective fields
+- click `Sign In`
+
+********
+
+> _Congratulations! You did the things! Now we are going to test the live update feature, which as of 16/11/17, can only be tested with the seed data. So..._
+
+- click the hamburger menu on the top left, and click `Log Out`
+- click `Sign In` on the landing page
+- enter `dan@rootsystems.nz` in the email field
+- enter `password` in the password field
+- click 'Sign In`
+
+> _Your dashboard is so minimalistic! The seed data means you've already created your profile and setup a group, supplier and products. Let's get this order started..._
+
+- click `Start Order`
+
+> _A `Complete Order Pre-Requisites` task appears! This is a bit silly since that stuff has already been set up, but until that's tidied up, let's roll with it..._
+
+- click `Complete Order Pre-Requisites`
+- click `Finish pre-requisites for ordering`
+- click `Setup group profile and members`
+
+> _Since we're just playing this silly game to get to the juicy bits, we don't need to actually set this stuff up, we just need to trick the app into thinking we have..._
+
+- click `Done` in the top right hand corner
+- click `Setup supplier profile and products`
+- `Done` and `Done`
+
+> _Now this is where it starts to get serious..._
+
+- click `Start Order`
+- select _Ruru Kahui Ako_ as the group
+- click `Next`
+- select _School Supplies R'Us_ as the supplier
+- click `Next`
+- select _Dan Lewis_ as an admin
+- click `Next`
+- `Done` and `Done`!
+
+> _Woosh! Back to the dashboard again. Let's get ordering!_
+
+- click `Add Items To This Order`
+
+> _My, look at all these products! Let's order some..._
+
+- select `Laptop Pro 3` by hitting its `Click Here` button
+- enter a quantity of _20_ for the first price point, and _40_ for the second
+- click `Add` to add this product to your order
+- click `Done`
+
+> _Wonderful! Now "Dan" has placed his order, let's log in as another member of the "Ruru Kahui Ako" group and order laptops as "Sarah"..._
+
+- click the hamburger menu on the top left, and click `Log Out`
+- click the `Sign In` button on the landing page
+- enter _sarah@rootsystems.nz_ in the email field
+- enter _password_ in the password field
+- click 'Sign In`
+
 
 
 ```
