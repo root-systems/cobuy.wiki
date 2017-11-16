@@ -98,11 +98,11 @@
 
 - click the hamburger menu on the top left, and click `Log Out`
 - click `Sign In` on the landing page
-- enter `dan@rootsystems.nz` in the email field
-- enter `password` in the password field
+- enter _dan@rootsystems.nz_ in the email field
+- enter _password_ in the password field
 - click 'Sign In`
 
-> _Your dashboard is so minimalistic! The seed data means you've already created your profile and setup a group, supplier and products. Let's get this order started..._
+> The seed data means Dan has already created a profile and setup a group, supplier and products. Let's get this order started..._
 
 - click `Start Order`
 
@@ -129,11 +129,14 @@
 - click `Next`
 - `Done` and `Done`!
 
-> _Woosh! Back to the dashboard again. Let's get ordering!_
+> _Woosh! Back to the dashboard again. An `Add Items To This Order` task has appeared.  Let's get ordering!_
 
 - click `Add Items To This Order`
 
-> _My, look at all these products! Let's order some..._
+> _My, look at all these lovely products! Let's order some... but first! To test the live order update feature, we need to log in as another member of the "Ruru Kahui Ako" group. The current hack for this requires that we take note of the task route on this product screen, so..._
+
+
+***
 
 - select `Laptop Pro 3` by hitting its `Click Here` button
 - enter a quantity of _20_ for the first price point, and _40_ for the second
