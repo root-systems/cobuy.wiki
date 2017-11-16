@@ -135,21 +135,34 @@
 
 > _My, look at all these lovely products! Let's order some... but first! To test the live order update feature, we need to log in as another member of the "Ruru Kahui Ako" group. The current hack for this requires that we take note of the task route on this product screen, so..._
 
-
-***
-
-- select `Laptop Pro 3` by hitting its `Click Here` button
-- enter a quantity of _20_ for the first price point, and _40_ for the second
-- click `Add` to add this product to your order
-- click `Done`
-
-> _Wonderful! Now "Dan" has placed his order, let's log in as another member of the "Ruru Kahui Ako" group and order laptops as "Sarah"..._
-
-- click the hamburger menu on the top left, and click `Log Out`
+- highlight and copy the route in the address bar (it should look like `http://localhost:3000/tasks/#`)
+- open a new **Incognito window** in your browser and position these two browser windows so you can see both at the same time
+- go to `localhost:3000`
 - click the `Sign In` button on the landing page
 - enter _sarah@rootsystems.nz_ in the email field
 - enter _password_ in the password field
 - click 'Sign In`
+
+> _At the moment there are no tasks assigned to Sarah on the dashboard, but..._
+
+- paste the task route from Dan's product page into Sarah's incognito window address bar and hit `enter`
+
+> _Ah! Now Sarah is looking at the same product list for the same order that Dan is looking at! Huzzah!_
+
+- in Sarah's window, select `Laptop Pro 3` by hitting its `Click Here` button
+- switch to Dan's window, and select `Laptop Pro 3` by hitting its `Click Here` button
+- enter a quantity of _20_ for the first price point, and _40_ for the second
+- click `Add` to add this product to Dan's order
+
+> _Watch Sarah's window to see that Dan's laptop order displays - under the first price point it should say `Dan Lewis is buying 20`, and under the second price point it should say `Dan Lewis is buying 40`_
+
+- in Dan's window, select `Laptop Pro 3` again by hitting its `Click Here` button 
+- switch to Sarah's window, and enter a quantity of _30_ for the first price point, and _80_ for the second
+- click `Add` to add this product to Sarah's order
+
+> _Watch Dan's window to see that Sarah's laptop order displays - under the first price point it should say `Sarah Rogers is buying 30`, and under the second price point it should say `Sarah Rogers is buying 80`_
+
+
 
 
 
