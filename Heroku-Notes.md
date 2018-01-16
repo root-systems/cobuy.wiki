@@ -1,5 +1,10 @@
 Running seed:
+
 `heroku run npm run db seed:run --app cobuy-tapin`
+
+Running migrations:
+
+`heroku run npm run db migrate:latest --app cobuy-tapin`
 
 List backups:
 
