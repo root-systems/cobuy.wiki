@@ -16,4 +16,4 @@ Get URL for previous DB backup:
 
 Restore previous backup:
 
-`heroku pg:backups:restore <backupId> <backupURL> --app sushi`
+`heroku pg:backups:restore <backupId> <backupURL> --app cobuy-tapin`
