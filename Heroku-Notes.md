@@ -14,6 +14,10 @@ Get URL for previous DB backup:
 
 `heroku pg:backups:url <backupId> --app cobuy-tapin`
 
+Create backup:
+
+`heroku pg:backups:capture --app cobuy-tapin`
+
 Restore previous (i.e. most recent) backup:
 
 `heroku pg:backups:restore --app cobuy-tapin`
